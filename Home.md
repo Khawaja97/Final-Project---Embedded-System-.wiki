@@ -52,7 +52,6 @@ Below that you will see a line for your SSID. Enter your networks SSID here.
 On the line below the SSID enter your network access password
 
 Here is my video showing the ESP32-CAM: 
-
 https://youtu.be/DUxFWfaQQgc
 
 
