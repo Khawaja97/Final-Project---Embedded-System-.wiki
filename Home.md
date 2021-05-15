@@ -10,3 +10,11 @@ Instead, you will need to add an external FTDI adapter.
 Set up your circuit using the image below: 
 
 ![](https://i1.wp.com/dronebotworkshop.com/wp-content/uploads/2020/05/ESP32-CAM-hookup.jpeg?w=768&ssl=1)
+
+Here is my video showing the ESP32-CAM: 
+
+https://youtu.be/DUxFWfaQQgc
+
+
+
+
