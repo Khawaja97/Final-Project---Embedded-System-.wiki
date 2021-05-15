@@ -54,7 +54,6 @@ On the line below the SSID enter your network access password
 Here is my video showing the ESP32-CAM: 
 https://youtu.be/DUxFWfaQQgc
 
-
-# ### ## # **Note: The ESP32-CAM only works with 2.4 GHz WiFi networks. My WiFi is 5GHz. That is why the page is not loading in the video. Everything else is working fine. **
+# Note: The ESP32-CAM only works with 2.4 GHz WiFi networks. My WiFi is 5GHz. That is why the page is not loading in the video. Everything else is working fine.
 
 Source: https://dronebotworkshop.com/esp32-cam-intro/
