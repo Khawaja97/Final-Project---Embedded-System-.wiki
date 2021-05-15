@@ -48,11 +48,12 @@ The sketch turns the ESPO32-CAM into a full-featured online camera, complete wit
 Before we can use the sketch you will need to modify it for our network and to select the correct ESP32 module.
 
 Under the lines saying Select Camera Model, you need to select the correct entry for your board. The one I used is CAMERA_MODEL_AI_THINKER
-Below that you will see a line for your SSID. Enter your networks SSID here.
+Below that you will see a line for your SSID. Enter your network's SSID here.
 On the line below the SSID enter your network access password
 
 Here is my video showing the ESP32-CAM: 
 https://youtu.be/DUxFWfaQQgc
+
 
 
 
